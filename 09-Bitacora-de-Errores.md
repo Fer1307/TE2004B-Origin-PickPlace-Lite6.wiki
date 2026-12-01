@@ -29,18 +29,17 @@ Errores previos al CAD/entorno: venv bloqueado por el antivirus en Windows; MATL
 | 16 | *Unable to connect to Raspberry Pi* | IP de Wi‑Fi cambió (.246 → .210) | `hostname -I`; actualizar la IP |
 | 17 | 0 marcas candidatas | Se rellenaba lo oscuro de toda la imagen | Buscar dentro del papel; umbrales relativos + anillo |
 | 18 | 2 y luego 0 candidatas con otra exposición | Exposición automática + umbral fijo | Exposición fija + percentil 95 |
-| 19 | Imagen PPM corrupta al subirla | Binario tratado como texto | Convertir a PNG |
-| 20 | *left-hand side ... complex* | `str2double` en codegen | `real(str2double(...))` |
-| 21 | Cuadrado rosa detectado como rojo | Con cámara fija el rosa mide H ≈ 0.985 | Nuevos rangos de rojo, rosa y naranja |
-| 22 | Cruz y pentágono no detectados | `imclose` 7×7 los unió | Cierre 3×3 |
-| 23 | Huecos predichos corridos 15–30 mm | Hueco rosa tomado como rojo → Kabsch torcido | Se corrige con #21 |
-| 24 | Área de la estrella casi fuera de tolerancia | `areaHueco` era la boca, no el piso | Áreas de hueco medidas |
+| 19 | *left-hand side ... complex* | `str2double` en codegen | `real(str2double(...))` |
+| 20 | Cuadrado rosa detectado como rojo | Con cámara fija el rosa mide H ≈ 0.985 | Nuevos rangos de rojo, rosa y naranja |
+| 21 | Cruz y pentágono no detectados | `imclose` 7×7 los unió | Cierre 3×3 |
+| 22 | Huecos predichos corridos 15–30 mm | Hueco rosa tomado como rojo → Kabsch torcido | Se corrige con #21 |
+| 23 | Área de la estrella casi fuera de tolerancia | `areaHueco` era la boca, no el piso | Áreas de hueco medidas |
 
 ## Robustez
 
 | # | Síntoma | Causa | Solución |
 |---|---|---|---|
-| 25 | Dos piezas juntas desaparecen | Etiquetado sin color | `etiquetarPorColor` |
-| 26 | Pieza partida en dos | Sombra del poste | Unión del mismo color a 3 px |
-| 27 | Cruz sola no detectada | Caras oscuras entre rojo y naranja | S mínima 0.60 + grupo rojo/naranja |
-| 28 | Pieza pegada a la charola tomada como hueco | Sombra unida a la mancha negra | Charola por forma conocida, reducida 5 mm |
+| 24 | Dos piezas juntas desaparecen | Etiquetado sin color | `etiquetarPorColor` |
+| 25 | Pieza partida en dos | Sombra del poste | Unión del mismo color a 3 px |
+| 26 | Cruz sola no detectada | Caras oscuras entre rojo y naranja | S mínima 0.60 + grupo rojo/naranja |
+| 27 | Pieza pegada a la charola tomada como hueco | Sombra unida a la mancha negra | Charola por forma conocida, reducida 5 mm |
