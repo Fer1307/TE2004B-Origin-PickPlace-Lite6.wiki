@@ -25,7 +25,6 @@ flowchart TD
 - Toolboxes: Raspberry Pi Blockset, visión, MATLAB Coder, procesamiento de señales.
 - Reflashear la Pi con Bookworm quedó como plan B; ya no hizo falta.
 
-> Pendiente para el repo: copiar el texto real de `/usr/local/bin/g++` y `/usr/local/include/lc_compat.h` de la Pi.
 
 ## 3. Red laptop ↔ robot (etapa 1)
 
