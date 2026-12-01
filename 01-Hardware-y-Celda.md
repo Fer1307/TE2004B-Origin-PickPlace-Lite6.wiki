@@ -45,7 +45,7 @@ Modela la celda como está armada:
 - Área blanca con las 4 marcas, la charola de 8 huecos y las 7 piezas de colores sueltas alrededor.
 - Tripié **afuera del área, a la derecha** viendo al robot de frente, con dos patas alineadas al borde del área y abiertas un poco más que ella.
 - Extensor de 165 mm **montado de canto** (amortigua las vibraciones que aparecían montándolo plano) y cámara girada 90°, mirando hacia abajo a **630 mm**.
-- Robot con la pinza abierta, Raspberry Pi, fuente y paro de emergencia en su lugar. Sin laptop.
+- Robot con la pinza abierta, Raspberry Pi, fuente y paro de emergencia en su lugar.
 
 En el Report view imprime el radio de cada pieza y cada hueco al eje del robot contra 415 mm, si las 4 marcas quedan en la vista de la cámara y si las patas del tripié chocan con la placa del robot o caen dentro del área.
 
