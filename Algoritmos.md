@@ -300,7 +300,7 @@ Pose preliminar usada en la clasificación: $`\theta=\tfrac12\operatorname{atan2
       - Retroceder y liberar la última pieza seleccionada
    - **si no, si** el candidato no está usado ni bloqueado por piezas colocadas **entonces**
       - Calcular costo acumulado $`c`$ al añadir el candidato
-      - $`LB\gets c+\sum_{j\text{ pendientes tras añadir candidato}}m_j`$
+      - $`LB\gets c+\sum_{j\text{ restantes tras añadir candidato}}m_j`$
       - **si** $`LB<UB`$ **entonces**
          - Añadir candidato y marcarlo como usado
          - **si** la secuencia está completa **entonces**

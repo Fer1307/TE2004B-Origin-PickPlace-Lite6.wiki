@@ -8,9 +8,22 @@ Sistema que, con **una sola foto**, detecta 7 piezas de colores y una charola ne
 - **Control del robot:** Python 3.10 + `xarm-python-sdk`.
 - **Código:** [repositorio](https://github.com/Fer1307/TE2004B-Origin-PickPlace-Lite6) (`cad/`, `matlab/`, `pi/`).
 
+<!-- VIDEO: reemplaza VIDEO_ID por el código del enlace de YouTube (lo que va después de "watch?v=" o de "youtu.be/")
+     y borra las marcas de comentario de este bloque.
+
+## Video
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=VIDEO_ID">
+    <img src="https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg" alt="Video de la celda pick and place" width="640">
+  </a>
+</p>
+
+-->
+
 ## Equipo Origin
 
-**Reto:** Pick and place usando visión computacional, Raspberry Pi y MATLAB
+**Reto:** Pick and place usando visión computacional, Raspberry Pi y MATLAB  
 **Materia:** TE2004B Diseño de sistemas embebidos avanzados, Grupo 501, Tecnológico de Monterrey Campus Puebla, noviembre 2026.
 
 | Integrante | Matrícula |
@@ -49,15 +62,15 @@ flowchart LR
 | 6 | [Optimización y complejidad](06-Optimizacion-y-Complejidad) | Visión O(N), comparación de algoritmos de orden |
 | 7 | [Robustez: piezas pegadas](07-Robustez-Piezas-Pegadas) | Piezas juntas, pegadas a la charola, verificación final |
 | 8 | [Parámetros](08-Parametros) | Valores finales y para qué sirve cada uno |
-| 9 | [Bitácora de errores](09-Bitacora-de-Errores) | 28 errores: síntoma, causa y solución |
-| 10 | [Pendientes](10-Pendientes) | Lo que falta probar o mejorar |
+| 9 | [Bitácora de errores](09-Bitacora-de-Errores) | 27 errores: síntoma, causa y solución |
+| 10 | [Limitaciones](10-Limitaciones) | Escenas que el código no resuelve y qué pasa en cada una |
 | — | [Algoritmos](Algoritmos) | Pseudocódigo, complejidad y diagramas de flujo |
 
 ## Diagrama de flujo
 
 <p align="center"><img src="https://github.com/Fer1307/TE2004B-Origin-PickPlace-Lite6/raw/main/media/process_flowchart.png" alt="Diagrama de flujo del proceso" width="420"></p>
 
-## Estado actual
+## Resultados
 
 | Resultado | Estado |
 |---|---|
@@ -67,6 +80,6 @@ flowchart LR
 | Ciclo completo desde la laptop | Funciona (ajuste fino con trims) |
 | Calibración de cámara en la Pi (`.elf`) | 4/4 marcas, diferencia de escala 0.2 % |
 | Visión en la Pi (`.elf`) | 14/14 objetos, plan válido de 52 órdenes |
-| Ciclo completo de 7 piezas desde la Pi | **Pendiente de confirmar** |
-| Piezas pegadas entre sí / a la charola | Corregido y probado en Python; **pendiente de probar compilado** |
+| Ciclo completo de 7 piezas desde la Pi | Funciona: foto, plan, robot y verificación con un solo comando |
+| Piezas pegadas entre sí / a la charola | Funciona en la versión compilada en la Pi |
 | Verificación final de huecos | Implementada; `fLleno = 0.65` (lleno ≥ 0.8, vacío ≤ 0.5) |

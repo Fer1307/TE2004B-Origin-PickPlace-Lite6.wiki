@@ -10,5 +10,5 @@
 - [7. Robustez](07-Robustez-Piezas-Pegadas)
 - [8. Parámetros](08-Parametros)
 - [9. Bitácora de errores](09-Bitacora-de-Errores)
-- [10. Pendientes](10-Pendientes)
+- [10. Limitaciones](10-Limitaciones)
 - [Algoritmos](Algoritmos)

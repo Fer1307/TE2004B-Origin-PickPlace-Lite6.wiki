@@ -38,7 +38,6 @@ flowchart TD
 - **Causa:** las caras laterales y la sombra de la pieza (oscuras) se unían a la mancha negra de la charola. Al rellenar esa mancha, la pieza quedaba encerrada y se clasificaba como **hueco**. Dependía de qué tan oscura saliera la sombra de cada lado.
 - **Solución:** ya no se usa la silueta de la charola para decidir. Se usa **su forma conocida**: rectángulo de 210 × 110 mm, con centro y ángulo sacados de los momentos de la mancha negra. Un objeto es hueco solo si su centro cae dentro de ese rectángulo **reducido 5 mm**. Una pieza pegada por fuera queda a más de ~12 mm del borde interior.
 - **Resultado:** piezas pegadas arriba, abajo, izquierda y derecha: **0/4 → 4/4**. Escena normal: 0 errores.
-- **Límite:** si una pieza se mete debajo de la charola o queda encima de su orilla, el resultado puede variar.
 
 ## Verificación final
 
@@ -50,14 +49,14 @@ Con el robot ya en HOME:
 
 Primera prueba real: detectó bien los 3 casos (pentágono afuera, cuadrado chueco, hueco de la cruz vacío).
 
-## Estado
+## Resultados
 
-| Corrección | Probado en Python | Probado compilado en la Pi |
+| Corrección | Prueba en Python | Versión compilada en la Pi |
 |---|---|---|
-| Etiquetado por color | Sí, con foto real | Pendiente |
-| Unión del mismo color a 3 px | Sí, simulado | Pendiente |
-| Grupo rojo/naranja | Sí, con foto real | Pendiente |
-| Charola por forma conocida | Sí, con foto real | Pendiente |
-| Verificación final | — | 3/3 casos bien; `fLleno = 0.65` (medido: lleno ≥ 0.8, vacío ≤ 0.5) |
+| Etiquetado por color | Foto real | Funciona |
+| Unión del mismo color a 3 px | Simulado | Funciona |
+| Grupo rojo/naranja | Foto real | Funciona |
+| Charola por forma conocida | Foto real | Funciona |
+| Verificación final | — | Funciona; `fLleno = 0.65` (medido: lleno ≥ 0.8, vacío ≤ 0.5) |
 
-**Límites que no se pueden resolver con una cámara cenital:** piezas encimadas (la de abajo queda tapada) y una pieza tocando su propio hueco (mismo color; no pasa en la práctica por el borde negro).
+Las escenas que quedan fuera de lo que resuelve el código están en [Limitaciones](10-Limitaciones).

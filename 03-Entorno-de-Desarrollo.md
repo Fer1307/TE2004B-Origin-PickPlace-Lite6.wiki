@@ -23,7 +23,6 @@ flowchart TD
 - Copiar libcamera 0.7 no sirve (ABI incompatible).
 - **Solución:** R2026b en `/usr/local/MATLAB/R2026b` (R2026a desinstalado) + un envoltorio de `g++` y un encabezado `lc_compat.h` en la Pi + `apt-mark hold` para que libcamera no se actualice.
 - Toolboxes: Raspberry Pi Blockset, visión, MATLAB Coder, procesamiento de señales.
-- Reflashear la Pi con Bookworm quedó como plan B; ya no hizo falta.
 
 
 ## 3. Red laptop ↔ robot (etapa 1)

@@ -42,7 +42,7 @@ Cada pieza y **su hueco** tienen el mismo color, así que el color identifica qu
 |---|---|---|---|
 | Verde | Rectángulo | 0.330–0.500 | Sin cambios |
 | Rojo | Cruz | 0.000–0.033, S ≥ 0.60 | S mínima bajó de 0.88 a 0.60 porque las caras oscuras de la cruz se perdían |
-| Morado | Pentágono | 0.640–0.810 | Saturación baja (~0.40): vigilar que no capte papel o charola |
+| Morado | Pentágono | 0.640–0.810 | Saturación baja (~0.40), la más cercana al papel y a la charola |
 | Rosa | Cuadrado | 0.850–1.000 | Antes 0.820–0.954; con la cámara fija el rosa mide H ≈ 0.985 y salía como rojo |
 | Amarillo | Triángulo | 0.101–0.210 | Sin cambios |
 | Azul | Estrella | 0.510–0.635 | Sin cambios |

@@ -47,4 +47,4 @@ Detalles de la ramificación y poda:
 | `rasp_vision` | O(N) en el recorte + O(n·r²) poste + B&B (~250–525 nodos) | O(N) + O(n) |
 | `ejecutar.py` | O(m), m = 52 órdenes para 7 piezas | O(m) |
 
-Gastos que se mantienen a propósito: escribir `deteccion.ppm` y `clases.ppm` (solo depuración; quitar en la versión final).
+Gasto que se mantiene a propósito: escribir `deteccion.ppm` y `clases.ppm`, que permiten revisar la detección de cada corrida.

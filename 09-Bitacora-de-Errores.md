@@ -32,7 +32,7 @@ Errores previos al CAD/entorno: venv bloqueado por el antivirus en Windows; MATL
 | 19 | *left-hand side ... complex* | `str2double` en codegen | `real(str2double(...))` |
 | 20 | Cuadrado rosa detectado como rojo | Con cámara fija el rosa mide H ≈ 0.985 | Nuevos rangos de rojo, rosa y naranja |
 | 21 | Cruz y pentágono no detectados | `imclose` 7×7 los unió | Cierre 3×3 |
-| 22 | Huecos predichos corridos 15–30 mm | Hueco rosa tomado como rojo → Kabsch torcido | Se corrige con #21 |
+| 22 | Huecos predichos corridos 15–30 mm | Hueco rosa tomado como rojo → Kabsch torcido | Se corrige con #20 |
 | 23 | Área de la estrella casi fuera de tolerancia | `areaHueco` era la boca, no el piso | Áreas de hueco medidas |
 
 ## Robustez
