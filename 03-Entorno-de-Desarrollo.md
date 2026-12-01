@@ -61,4 +61,3 @@ uv pip install xarm-python-sdk
 
 - La IP de Wi‑Fi de la Pi cambia por DHCP (pasó de `.246` a `.210`). Revisar con `hostname -I`.
 - Correr los `.elf` **sin `sudo`** (usuario en el grupo `video`), para que los `.txt` no queden con dueño `root`.
-- **No subir contraseñas al repo:** usar `setenv('PI_PASS', '...')` o `TU_PASSWORD` como marcador.
