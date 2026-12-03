@@ -15,7 +15,7 @@ Sistema que, con **una sola foto**, detecta 7 piezas de colores y una charola ne
 
 <p align="center">
   <a href="https://youtu.be/sTkLPO_996c">
-    <img src="https://youtu.be/sTkLPO_996c/maxresdefault.jpg" alt="Video de la celda pick and place" width="640">
+    <img src="https://img.youtube.com/vi/sTkLPO_996c/maxresdefault.jpg" alt="Video de la celda pick and place" width="640">
   </a>
 </p>
 
