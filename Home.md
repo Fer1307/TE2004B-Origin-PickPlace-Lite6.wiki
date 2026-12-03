@@ -8,18 +8,15 @@ Sistema que, con **una sola foto**, detecta 7 piezas de colores y una charola ne
 - **Control del robot:** Python 3.10 + `xarm-python-sdk`.
 - **Código:** [repositorio](https://github.com/Fer1307/TE2004B-Origin-PickPlace-Lite6) (`cad/`, `matlab/`, `pi/`).
 
-<!-- VIDEO: reemplaza VIDEO_ID por el código del enlace de YouTube (lo que va después de "watch?v=" o de "youtu.be/")
-     y borra las marcas de comentario de este bloque.
+
 
 ## Video
 
 <p align="center">
-  <a href=https://youtu.be/sTkLPO_996c>
+  <a href="https://youtu.be/sTkLPO_996c">
     <img src="https://img.youtube.com/vi/sTkLPO_996c/maxresdefault.jpg" alt="Video de la celda pick and place" width="640">
   </a>
 </p>
-
--->
 
 ## Equipo Origin
 
