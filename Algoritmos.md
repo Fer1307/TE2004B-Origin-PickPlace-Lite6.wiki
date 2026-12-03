@@ -421,3 +421,18 @@ La validación de límites no comprueba colisiones ni confirma físicamente el e
 
 $`N`$: píxeles; $`m`$: marcas candidatas; $`p,q`$: puntos de ajuste y validación; $`c`$: componentes; $`B_i`$: área de caja delimitadora; $`b_i`$: puntos de envolvente o borde según etapa; $`g_i`$: píxeles de ventana; $`U`$: costo de Union-Find; $`h`$: huecos observados; $`n`$: piezas. El etiquetado ordena regiones y recorre cajas, por lo que no se garantiza $`O(N)`$ para toda imagen. La verificación detecta posibles fallos pero no replanifica ni garantiza el encaje físico.
 
+---
+
+## Preguntas frecuentes sobre la detección
+
+### 3. ¿Guarda todas las características que utiliza para reconocerlas?
+
+No. Hay algunas características que **calcula durante la detección**, pero no guarda individualmente:
+
+- Rangos HSV y valores HSV medidos.
+- Solidez (`Solidity`).
+- Relación de aspecto.
+- Coincidencia del contorno con los bordes Sobel.
+- Puntuación utilizada para seleccionar la mejor región.
+
+Esas características ayudan a decidir si una región corresponde a una figura válida, pero no quedan almacenadas en `piezas` ni `destinos`.
