@@ -425,7 +425,7 @@ $`N`$: píxeles; $`m`$: marcas candidatas; $`p,q`$: puntos de ajuste y validaci�
 
 ## Preguntas frecuentes sobre la detección
 
-### 3. ¿Guarda todas las características que utiliza para reconocerlas?
+### ¿Guarda todas las características que utiliza para reconocerlas?
 
 No. Hay algunas características que **calcula durante la detección**, pero no guarda individualmente:
 
