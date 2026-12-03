@@ -11,4 +11,5 @@
 - [8. Parámetros](08-Parametros)
 - [9. Bitácora de errores](09-Bitacora-de-Errores)
 - [10. Limitaciones](10-Limitaciones)
+- [11. Toolboxes de MATLAB](11-Toolboxes-de-MATLAB)
 - [Algoritmos](Algoritmos)

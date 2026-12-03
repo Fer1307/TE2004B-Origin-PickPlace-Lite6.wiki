@@ -64,6 +64,7 @@ flowchart LR
 | 8 | [Parámetros](08-Parametros) | Valores finales y para qué sirve cada uno |
 | 9 | [Bitácora de errores](09-Bitacora-de-Errores) | 27 errores: síntoma, causa y solución |
 | 10 | [Limitaciones](10-Limitaciones) | Escenas que el código no resuelve y qué pasa en cada una |
+| 11 | [Toolboxes de MATLAB](11-Toolboxes-de-MATLAB) | Toolboxes que usa el código y por qué algunas funciones son propias |
 | — | [Algoritmos](Algoritmos) | Pseudocódigo, complejidad y diagramas de flujo |
 
 ## Diagrama de flujo

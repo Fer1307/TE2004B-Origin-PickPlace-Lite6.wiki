@@ -22,7 +22,7 @@ flowchart TD
 - `raspi()` compila en la Pi un servidor de E/S en C/C++. El de **R2026a** espera **libcamera 0.7**; Raspberry Pi OS Trixie trae **0.8**. Síntoma: *"Transport layer object is corrupted"*.
 - Copiar libcamera 0.7 no sirve (ABI incompatible).
 - **Solución:** R2026b en `/usr/local/MATLAB/R2026b` (R2026a desinstalado) + un envoltorio de `g++` y un encabezado `lc_compat.h` en la Pi + `apt-mark hold` para que libcamera no se actualice.
-- Toolboxes: Raspberry Pi Blockset, visión, MATLAB Coder, procesamiento de señales.
+- Toolboxes instaladas: Raspberry Pi Blockset, visión, MATLAB Coder, procesamiento de señales. Las que usa el código y por qué hay funciones propias: [11. Toolboxes de MATLAB](11-Toolboxes-de-MATLAB).
 
 
 ## 3. Red laptop ↔ robot (etapa 1)
